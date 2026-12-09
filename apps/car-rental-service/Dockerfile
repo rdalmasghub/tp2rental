@@ -1,5 +1,5 @@
 # Build stage
-FROM gradle:8.14-jdk17@sha256:4adc63f5657468850c2012dc27efba47a25a61fab5a4993f4ff3bf8f295a751c AS builder
+FROM gradle:8.14-jdk17@sha256:ee7ba1050ccf8701b69cb4b4d9f54ea6000a9e18a5107ba36fcf916e8f84e7b1 AS builder
 WORKDIR /app
 COPY . .
 RUN gradle clean build -x test
